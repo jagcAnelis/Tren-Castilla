@@ -1,0 +1,56 @@
+ProductDownload (ID: 6) cannot be saved. Product (ID: 331). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:55
+ProductDownload (ID: 18) cannot be saved. Product (ID: 336). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:55
+ProductDownload (ID: 20) cannot be saved. Product (ID: 337). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 22) cannot be saved. Product (ID: 338). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 72) cannot be saved. Product (ID: 363). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 74) cannot be saved. Product (ID: 364). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 96) cannot be saved. Product (ID: 375). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 98) cannot be saved. Product (ID: 376). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 108) cannot be saved. Product (ID: 381). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 112) cannot be saved. Product (ID: 383). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 114) cannot be saved. Product (ID: 384). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 124) cannot be saved. Product (ID: 389). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 142) cannot be saved. Product (ID: 398). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 148) cannot be saved. Product (ID: 401). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 07:59:56
+ProductDownload (ID: 190) cannot be saved. Product (ID: 837). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:09
+ProductDownload (ID: 192) cannot be saved. Product (ID: 838). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:09
+ProductDownload (ID: 194) cannot be saved. Product (ID: 839). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:10
+ProductDownload (ID: 196) cannot be saved. Product (ID: 840). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:10
+ProductDownload (ID: 198) cannot be saved. Product (ID: 841). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:10
+ProductDownload (ID: 200) cannot be saved. Product (ID: 842). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:10
+ProductDownload (ID: 202) cannot be saved. Product (ID: 843). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:10
+ProductDownload (ID: 204) cannot be saved. Product (ID: 844). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:12
+ProductDownload (ID: 206) cannot be saved. Product (ID: 887). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:12
+ProductDownload (ID: 231) cannot be saved. Product (ID: 1189). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:16
+ProductDownload (ID: 257) cannot be saved. Product (ID: 1417). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:19
+ProductDownload (ID: 261) cannot be saved. Product (ID: 1429). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:20
+ProductDownload (ID: 291) cannot be saved. Product (ID: 1452). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:20
+ProductDownload (ID: 295) cannot be saved. Product (ID: 1458). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:20
+ProductDownload (ID: 297) cannot be saved. Product (ID: 1460). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:20
+ProductDownload (ID: 301) cannot be saved. Product (ID: 1464). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:20
+ProductDownload (ID: 305) cannot be saved. Product (ID: 1468). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:20
+ProductDownload (ID: 307) cannot be saved. Product (ID: 1470). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:21
+ProductDownload (ID: 310) cannot be saved. Product (ID: 1761). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:23
+ProductDownload (ID: 319) cannot be saved. Product (ID: 2004). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:27
+ProductDownload (ID: 325) cannot be saved. Product (ID: 2007). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:27
+ProductDownload (ID: 370) cannot be saved. Product (ID: 3003). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:38
+ProductDownload (ID: 386) cannot be saved. Product (ID: 3032). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:38
+ProductDownload (ID: 393) cannot be saved. Product (ID: 3036). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:38
+ProductDownload (ID: 395) cannot be saved. Product (ID: 3037). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:38
+ProductDownload (ID: 397) cannot be saved. Product (ID: 3038). La propiedad ProductDownload-&gt;date_add no es válida - 2025-12-09 08:00:38
+Customer (ID: 956) cannot be saved. La propiedad Customer-&gt;firstname no es válida - 2025-12-09 08:03:41
+Customer (ID: 1291) cannot be saved. La propiedad Customer-&gt;email no es válida - 2025-12-09 08:03:53
+Customer (ID: 1358) cannot be saved. La propiedad Customer-&gt;firstname no es válida - 2025-12-09 08:03:57
+Customer (ID: 1370) cannot be saved. La propiedad Customer-&gt;firstname no es válida - 2025-12-09 08:03:58
+Customer (ID: 1375) cannot be saved. La propiedad Customer-&gt;email no es válida - 2025-12-09 08:03:58
+Customer (ID: 1903) cannot be saved. La propiedad Customer-&gt;lastname no es válida - 2025-12-09 08:04:16
+Customer (ID: 1911) cannot be saved. La propiedad Customer-&gt;email no es válida - 2025-12-09 08:04:16
+Customer (ID: 1954) cannot be saved. La propiedad Customer-&gt;email no es válida - 2025-12-09 08:04:19
+Customer (ID: 1971) cannot be saved. La propiedad Customer-&gt;email no es válida - 2025-12-09 08:04:20
+Customer (ID: 2149) cannot be saved. La propiedad Customer-&gt;firstname no es válida - 2025-12-09 08:04:30
+Customer (ID: 2531) cannot be saved. La propiedad Customer-&gt;email no es válida - 2025-12-09 08:04:44
+Customer (ID: 2935) cannot be saved. La propiedad Customer-&gt;email no es válida - 2025-12-09 08:04:55
+Customer (ID: 3719) cannot be saved. La propiedad Customer-&gt;lastname no es válida - 2025-12-09 08:05:22
+Customer (ID: 3973) cannot be saved. La propiedad Customer-&gt;email no es válida - 2025-12-09 08:05:30
+Customer (ID: 4267) cannot be saved. La propiedad Customer-&gt;lastname no es válida - 2025-12-09 08:05:39
+Customer (ID: 15578) cannot be saved. La propiedad Customer-&gt;firstname no es válida - 2025-12-09 08:05:41

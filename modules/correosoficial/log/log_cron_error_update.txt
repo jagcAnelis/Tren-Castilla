@@ -1,0 +1,2 @@
+CorreosOficial: REGISTRO DE ERRORES: 23-10-2025 10:40:53
+{"desError":null,"codError":"0","listaEnvios":[{"nEnvio":"9930002056015125","nEnvioCliente":null,"referencia":null,"codigoEstado":null,"descripcionEstado":null,"fechaEstado":null,"codigoIncidencia":null,"descripcionIncidencia":null,"fechaIncidencia":null,"codDelegacion":null,"codSeguimEnvio":"1","desSeguimEnvio":"KO - No existe el número de envío para el solicitante: 55555 ni en el rango de fechas permitidas."}]}

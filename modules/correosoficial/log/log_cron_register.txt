@@ -1,0 +1,7 @@
+CorreosOficial: LOG del CRON
+Comenzamos ejecucion Cron -> 23-10-2025 10:40:53
+Modificado valor de control CronLastExecutionTime => 2025-10-23 10:40:53
+Orden id => 12 con estado actual => 900
+23-10-2025 08:40:53:693400 estado de la orden => 12 no ha cambiado
+Finalizando cron, número de ordenes ejecutadas => 1
+Tiempo transcurrido en ejecución => 0 horas 0 minutos 1 segundos

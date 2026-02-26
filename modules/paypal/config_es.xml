@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>paypal</name>
+    <displayName><![CDATA[PayPal]]></displayName>
+    <version><![CDATA[6.5.0]]></version>
+    <description><![CDATA[Este m&oacute;dulo oficial de PayPal puede ayudarte a aumentar tus ventas al a&ntilde;adir las opciones de PayPal y Paga en 3 plazos de PayPal a tu tienda.]]></description>
+    <author><![CDATA[202 ecommerce]]></author>
+    <tab><![CDATA[payments_gateways]]></tab>
+	<confirmUninstall><![CDATA[¿Seguro que quieres eliminar tus datos?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+</module>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>correosoficial</name>
+    <displayName><![CDATA[Correos Ecommerce]]></displayName>
+    <version><![CDATA[2.3.0]]></version>
+    <description><![CDATA[M&oacute;dulo de Correos y Correos Express Espa&ntilde;a para la gesti&oacute;n de env&iacute;os. Integra servicios de paqueter&iacute;a nacional e internacional, haciendo que la gesti&oacute;n de sus pedidos sea una tarea r&aacute;pida y sencilla.]]></description>
+    <author><![CDATA[Grupo Correos]]></author>
+    <tab><![CDATA[shipping_logistics]]></tab>
+	<confirmUninstall><![CDATA[¿Confirmas que quieres desinstalarlo?]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

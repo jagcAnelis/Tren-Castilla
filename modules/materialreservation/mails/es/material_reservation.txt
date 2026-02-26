@@ -1,0 +1,12 @@
+Nueva solicitud de reserva de material
+
+Nombre: {mr_name}
+Email: {mr_email}
+Teléfono: {mr_phone}
+
+Productos solicitados ({mr_products_count}):
+{mr_products}
+
+-- 
+{shop_name}
+

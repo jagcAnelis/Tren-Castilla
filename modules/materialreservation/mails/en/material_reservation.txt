@@ -1,0 +1,12 @@
+New material reservation request
+
+Name: {mr_name}
+Email: {mr_email}
+Phone: {mr_phone}
+
+Requested products ({mr_products_count}):
+{mr_products}
+
+--
+{shop_name}
+

@@ -1,0 +1,60 @@
+{
+    "packages": [
+        {
+            "name": "sequra/php-client",
+            "version": "0.5.0",
+            "version_normalized": "0.5.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/sequra/php-client.git",
+                "reference": "b6a8a0492999bc8c02efd3f193d37089c4f26ad9"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/sequra/php-client/zipball/b6a8a0492999bc8c02efd3f193d37089c4f26ad9",
+                "reference": "b6a8a0492999bc8c02efd3f193d37089c4f26ad9",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "ext-json": "*",
+                "php": ">=5.4.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^10",
+                "symfony/dotenv": "^7.0"
+            },
+            "time": "2025-07-07T08:32:53+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Sequra\\PhpClient\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "SeQura Engineering",
+                    "email": "dev@sequra.es"
+                }
+            ],
+            "description": "PHP client for SeQura API",
+            "keywords": [
+                "pagos",
+                "payment",
+                "sequra"
+            ],
+            "support": {
+                "issues": "https://github.com/sequra/php-client/issues",
+                "source": "https://github.com/sequra/php-client/tree/0.5.0"
+            },
+            "install-path": "../sequra/php-client"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}

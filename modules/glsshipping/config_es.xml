@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>glsshipping</name>
+    <displayName><![CDATA[GLS Shipping	]]></displayName>
+    <version><![CDATA[3.9.7]]></version>
+    <description><![CDATA[M&oacute;dulo de gesti&oacute;n de env&iacute;os con GLS	]]></description>
+    <author><![CDATA[GLS]]></author>
+    <tab><![CDATA[shipping_logistics]]></tab>
+	<confirmUninstall><![CDATA[Se perderá la información de envíos gestionados con este módulo. ¿Está seguro?	]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

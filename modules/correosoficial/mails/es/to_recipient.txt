@@ -1,0 +1,17 @@
+{shop_name}
+
+{recipient_return_hello},
+
+{blockCorreos}
+
+{blockCEX}
+
+{recipient_return_thanks},
+
+{recipient_return_bye}
+{recipient_return_footer}
+
+----------------------------------------
+Contacto: {sender_email}
+Número de envío: {shipping_number}
+----------------------------------------

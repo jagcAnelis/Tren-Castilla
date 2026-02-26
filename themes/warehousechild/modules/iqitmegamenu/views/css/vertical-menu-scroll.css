@@ -1,0 +1,5 @@
+/* Vertical Menu Scroll Override */
+.cbp-vertical-on-top #cbp-hrmenu1-ul {
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+}

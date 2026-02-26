@@ -1,0 +1,20 @@
+{
+    "name": "correos/correos_oficial",
+    "description": "Correos and Correos Express Spain plugin for shipment management. It integrates national and international parcel services, making the management of your orders a quick and easy task.",
+    "type": "plugin",
+    "autoload": {
+        "psr-4": {
+            "CorreosOficial\\": "./src",
+            "CorreosOficial\\Models\\": "./models",
+            "CorreosOficial\\Classes\\": "./classes",
+            "CorreosOficial\\Classes\\Legacy\\": "./classes/legacy",
+            "CorreosOficialCommonLib\\Commons\\": "vendor/ecommerce_common_lib/Commons/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Grupo Correos"
+        }
+    ],
+    "require": {}
+}

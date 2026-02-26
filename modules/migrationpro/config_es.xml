@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>migrationpro</name>
+    <displayName><![CDATA[ Prestashop Upgrade and Migrate tool]]></displayName>
+    <version><![CDATA[7.0.6]]></version>
+    <description><![CDATA[Migration module to migrate or upgrade PrestaShop 1.7, 1.6, 1.5, 1.4, 1.3 to PrestaShop 8]]></description>
+    <author><![CDATA[MigrationPro]]></author>
+    <tab><![CDATA[migration_tools]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

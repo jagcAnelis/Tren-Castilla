@@ -1,0 +1,22 @@
+CorreosOficial: ÚLTIMA PETICIÓN: 23-10-2025 10:40:53
+Array
+(
+    [peticion] => Array
+        (
+            [0] => {"codigoCliente":"55555","nEnvios":["9930002056015125"],"idioma":""}
+        )
+
+    [url] => https://www.cexpr.es/wspsc/apiRestListaEnvios/json/listaEnvios
+    [cex_codes] => Array
+        (
+            [0] => 2
+        )
+
+)
+
+Array
+(
+    [peticion] => {"nEnvios":["PQ10YS9800134760241001W","PQ10YS9800134750141001T","PQ10YS9800135530128500Y","RV520010836ES","PS10YS9800135680141010M"]}
+    [url] => https://localizador.correos.es/canonico/eventos_envio_servicio_auth/PQ10YS9800134760241001W,PQ10YS9800134750141001T,PQ10YS9800135530128500Y,RV520010836ES,PS10YS9800135680141010M?codIdioma=ES
+)
+

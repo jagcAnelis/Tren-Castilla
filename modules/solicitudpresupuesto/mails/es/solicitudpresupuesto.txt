@@ -1,0 +1,24 @@
+Nueva solicitud de presupuesto
+
+Nombre: {name}
+Correo electrónico: {email}
+Teléfono: {phone}
+Referencia: {reference}
+Fabricante: {manufacturer}
+Escala: {scale}
+
+Descripción del problema:
+{description}
+
+Has recibido una nueva solicitud de presupuesto con los siguientes datos:
+
+Nombre: {name}
+Correo electrónico: {email}
+Teléfono: {phone}
+Referencia: {reference}
+Fabricante: {manufacturer}
+Escala: {scale}
+
+Descripción del problema:
+{description}
+

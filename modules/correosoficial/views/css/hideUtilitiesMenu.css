@@ -1,0 +1,5 @@
+/* ocultar tab en caso de tener activado el modulo de sislog */
+
+#subtab-AdminCorreosOficialUtilities {
+    display: none !important;
+}
